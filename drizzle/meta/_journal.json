@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1769697111569,
+      "tag": "0000_sturdy_nomad",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1769982688302,
+      "tag": "0001_smooth_kate_bishop",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1769984045921,
+      "tag": "0002_true_skin",
+      "breakpoints": true
+    }
+  ]
+}
